@@ -1,0 +1,36 @@
+wwtp_name,type,owner_type,permit,uic_num,injection_permit,lat_dd,long_dd
+Haliimaile Waste Stabilization Ponds,WWTP,Private,101,,FALSE,20.876068,-156.340192
+"5,000 gpd Hana Kai WWTP",WWTP,Private,102,UM-2005,TRUE,20.759322,-155.987073
+Hono Kai Resort - See 103b for replacement plant,WWTP,Private,103,UM-1871,TRUE,20.796654,-156.504281
+"Mitchell Residence WWTP - 3,000 gpd",WWTP,Private,104,,FALSE,20.857041,-156.639615
+"Hawaii Nature Ctr - 2,500 gpd",WWTP,Private,105,,FALSE,20.882923,-156.536518
+Maui Island Sands Resort,WWTP,Private,106,UM-1345,TRUE,20.7951,-156.507341
+"Kana'i A Nalu Condo - 32,000 gpd",WWTP,Private,107,UM-1863,TRUE,20.796372,-156.505623
+"1,200 GPD WWTP for Johnson Residence (6 bedrm)",WWTP,Private,108,,FALSE,20.935098,-156.668605
+"21,000 gpd Lauloa Condo WWTP",WWTP,Private,110,UM-1327,TRUE,20.794433,-156.507851
+"Maalaea Banyans Condo - 20,000 gpd",WWTP,Private,111,UM-1272,TRUE,20.795455,-156.506783
+"Maalaea Kai Condo - 27,000 gpd",WWTP,Private,112,UM-1273,TRUE,20.793389,-156.50917
+"Maalaea Mermaid Condo - 8,200 gpd",WWTP,Private,113,UM-1864,TRUE,20.792482,-156.510517
+"Maalaea Yacht Marina - 15,000 gpd",WWTP,Private,114,UM-1235,TRUE,20.793039,-156.509914
+"Makani A Kai Condo - 8,400 gpd",WWTP,Private,115,UM-1870,TRUE,20.796921,-156.50408
+"Makena Resort - 720,000 gpd",Reuse R1,Private,116,,FALSE,20.648173,-156.431518
+"Milowai Maalea Condo - 21,000 gpd",WWTP,Private,117,UM-1329,TRUE,20.792803,-156.509278
+"Pukalani WWTP - 400,000 gpd",Reuse R1,Private,118,,FALSE,20.829984,-156.354213
+Kahili Golf Course WWTP,WWTP,Private,119,,FALSE,20.827145,-156.512967
+"Midway Ctr - 1,200 gpd",Reuse R3,Private,120,,FALSE,20.891313,-156.460403
+"Hale Mahaolu Eha - 10,000 gpd",WWTP,Private,122,,FALSE,20.852263,-156.313588
+"VIP Food Svc - 10,500 gpd",WWTP,Private,123,,FALSE,20.893135,-156.460958
+"The Plantation Club at Kapalua - 6,000 gpd",WWTP,Private,125,,FALSE,21.006868,-156.638652
+"Maalaea Triangle Development - 50,000 gpd",WWTP,Private,127,UM-1954,TRUE,20.796931,-156.510433
+"The Gardens Upcountry- 8,000 gpd",WWTP,Private,129,,FALSE,20.835617,-156.332888
+"Haiku Market 10,000 GPD WWTP",WWTP,Private,129A,,FALSE,20.912738,-156.322144
+"Haleakala Natl Park Visitors Ctr - 9,700 gpd",WWTP,Public,131,UM-2700,TRUE,20.715181,-156.250631
+"Haleakala Natl Park - Kipahulu Comfort Station - 9,500 gpd",WWTP,Public,134,,FALSE,20.6616,-156.044868
+"Miller Residence (8 bedrms) - 1,600 gpd",WWTP,Private,135,,FALSE,20.848856,-156.646797
+"Kula Hospital - 30,000 gpd",WWTP,Private,136,UM-2198,TRUE,20.702503,-156.357236
+"Pulehunui Industrial Park - 20,000 gpd",WWTP,Private,137,UM-2933,TRUE,20.811048,-156.452942
+"Nityakash LLCWWTP (7 bedrms) - 2,000 gpd",WWTP,Private,138,,FALSE,20.914824,-156.235506
+Kihei WWTP,Reuse R1,Public,312,UM-1396,TRUE,20.735455,-156.444252
+Lahaina WWTP,Reuse R1,Public,313,UM-1357,TRUE,20.945798,-156.687089
+Wailuku-Kahului,Reuse R2,Public,314,UM-1398,TRUE,20.8956,-156.456245
+Maui Eko,Biosolids,Public,901,,FALSE,20.860438,-156.418711
