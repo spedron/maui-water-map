@@ -4,8 +4,11 @@ An interactive, self-contained map of Maui's water system: drinking-water source
 footprint, wastewater treatment and injection wells, sewer and recycled-water lines, aquifers, ditches, streams,
 wellhead protection zones and cesspools, built from public data.
 
-**Open the map:** download [`Plots/maui_water/maui_water_map.html`](Plots/maui_water/maui_water_map.html) and open
-it in a browser (it is one self-contained file, ~6 MB).
+**Open the map:** <https://spedron.github.io/maui-water-map/> (opens in any browser; nothing to install).
+
+To keep a copy offline, open [`Plots/maui_water/maui_water_map.html`](Plots/maui_water/maui_water_map.html) on
+GitHub and click the **Download raw file** button (the ⬇ icon above the file), then double-click the downloaded file.
+It is one self-contained ~6 MB file. Saving the GitHub page itself (or the "View raw" text) will not work.
 
 - **Hover** any feature for treatment and flow details; **click** to pin a popup whose links open each source
   document at the cited page.
